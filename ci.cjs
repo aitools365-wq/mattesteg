@@ -4,7 +4,7 @@ const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 
 process.chdir(__dirname);
-for (const file of ['dist/app.js', 'dist/engine.js', 'checks.cjs', 'preview.cjs', 'ci.cjs']) {
+for (const file of ['dist/app.js', 'dist/engine.js', 'dist/advanced.js', 'dist/articles.js', 'checks.cjs', 'preview.cjs', 'ci.cjs']) {
   execFileSync(process.execPath, ['--check', file], { stdio: 'inherit' });
 }
 execFileSync(process.execPath, ['checks.cjs'], { stdio: 'inherit' });
